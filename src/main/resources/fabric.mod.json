@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "unique_fishing_rods",
+  "version": "${version}",
+  "name": "Unique Fishing Rods",
+  "description": "Allows each fishing rod to keep its own fishing bobber.",
+  "authors": ["FishingRods"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fishingrods.UniqueFishingRods"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.5",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
